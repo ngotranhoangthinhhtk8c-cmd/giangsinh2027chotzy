@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7f5">
+  <meta name="description" content="Một thế giới Giáng sinh nhỏ, được làm dành riêng cho em.">
+  <title>Merry Christmas ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <canvas id="sparkles" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Bật hoặc tắt nhạc nền">♫ <span>Nhạc nền</span></button>
+  <button class="heart-float" id="heartFloat" aria-label="Gửi một trái tim">♡</button>
+  <audio id="bgMusic" loop preload="auto"><source src="assets/music/piano.mp3" type="audio/mpeg"></audio>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-star">✧</span> Mùa đông nhỏ <b>♡</b></a>
+    <nav aria-label="Điều hướng">
+      <a href="#home">Trang chủ</a><a href="#tree">Cây thông</a>
+      <a href="#letters">Lời nhắn</a><a href="#memories">Kỷ niệm</a><a href="#gift">Món quà</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div><div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <span class="hero-star star-a">✧</span><span class="hero-star star-b">✦</span><span class="hero-star star-c">✧</span>
+      <p class="eyebrow hero-enter">THÁNG MƯỜI HAI · MỘT MÓN QUÀ NHỎ</p>
+      <h1 class="hero-title">Merry Christmas,<br><em>gửi đến bé.</em></h1>
+      <p class="intro hero-enter delay-2">Anh đã chuẩn bị một điều nho nhỏ.<br>Hy vọng em sẽ chế nó tệ =))</p>
+      <a class="button glow-button hero-enter delay-3" href="#tree">Cùng khám phá nhé <span>♡</span></a>
+      <div class="hero-tree" aria-hidden="true">
+        <div class="tree-star">✦</div><div class="tree-shape"></div><div class="tree-trunk"></div>
+        <span class="tree-dot d1"></span><span class="tree-dot d2"></span><span class="tree-dot d3"></span><span class="tree-dot d4"></span><span class="tree-dot d5"></span>
+      </div>
+      <p class="scroll-hint">KÉO XUỐNG ĐỂ KHÁM PHÁ <span>↓</span></p>
+    </section>
+
+    <section class="section tree-section reveal" id="tree">
+      <p class="eyebrow">CÂY THÔNG NOEN MÀ EM MONG CHỜ</p>
+      <h2>Cây thông dành cho em</h2>
+      <p class="section-lead">Em đã mong chờ cây thông này, nên anh muốn dành cho nó một góc thật đặc biệt ♡.</p>
+      <div class="art-frame tilt-card">
+        <span class="frame-corner corner-one">✧</span><span class="frame-corner corner-two">✧</span>
+        <img src="assets/images/my-christmas-tree.jpg" alt="Bức tranh cây thông Noel hình học do Anh tự tay vẽ">
+        <span class="frame-caption">Anh đã thử từ nhiều loại và đây là loại mà a thấy nó hoàn hảo nhất ♡</span>
+        <span class="frame-shine"></span>
+      </div>
+      <p class="handwritten">“Em từng muốn anh vẽ một cây thông Noel.<br>Và đây là cây thông anh dành tặng cho em.”</p>
+      <button class="text-button" id="treeNote">Đọc thêm một chút +</button>
+      <p class="hidden-note" id="treeHidden">Từng tầng cây, từng đường nét và những món trang trí nhỏ đều được anh phác họa bằng tay. Bức tranh có thể chưa hoàn hảo, nhưng anh đã thật sự dành thời gian và sự chăm chút cho nó. Mong em sẽ thích ♡!</p>
+    </section>
+
+    <section class="section letters-section reveal" id="letters">
+      <p class="eyebrow">NHỮNG ĐIỀU NHỎ BÉ</p>
+      <h2>Vài lời muốn gửi em</h2>
+      <p class="section-lead">Có vài điều anh muốn nói. Em thử mở từng chiếc phong thư nhé.</p>
+      <div class="letter-grid">
+        <button class="letter-card" data-title="Một lời nhắn nhỏ" data-message="Cảm ơn em Vy vì đã xuất hiện và mang đến những khoảnh khắc thật đặc biệt. Mong rằng hôm nay của em sẽ dịu dàng và vui vẻ ♡."><span class="envelope-visual" aria-hidden="true"><span class="envelope-paper"></span><span class="envelope-base"></span><span class="envelope-flap"></span><span class="envelope-seal">♡</span></span><b>Một lời nhắn</b><small>Gửi em một chút ấm áp</small></button>
+        <button class="letter-card" data-title="Điều ước của anh" data-message="Anh mong em luôn có thật nhiều sức khỏe, bình yên và những lý do để mỉm cười. Mong những điều tốt đẹp sẽ tìm đến em ♡."><span class="envelope-visual" aria-hidden="true"><span class="envelope-paper"></span><span class="envelope-base"></span><span class="envelope-flap"></span><span class="envelope-seal">✧</span></span><b>Điều ước</b><small>Mong em luôn vui vẻ</small></button>
+        <button class="letter-card" data-title="Dành riêng cho em" data-message="Món quà này không cần phải thật lớn lao. Anh chỉ muốn tạo nên một điều có dấu ấn riêng, để em biết rằng anh đã nghĩ về em rất nhiều ♡."><span class="envelope-visual" aria-hidden="true"><span class="envelope-paper"></span><span class="envelope-base"></span><span class="envelope-flap"></span><span class="envelope-seal">♡</span></span><b>Dành cho em</b><small>Một điều thật đặc biệt</small></button>
+        <button class="letter-card" data-title="Bí mật nho nhỏ" data-message="Bí mật nhỏ là: Anh đã rất mong đến lúc em được nhìn thấy website này. Hy vọng em sẽ mỉm cười khi khám phá nó ♡."><span class="envelope-visual" aria-hidden="true"><span class="envelope-paper"></span><span class="envelope-base"></span><span class="envelope-flap"></span><span class="envelope-seal">✦</span></span><b>Bí mật nhỏ</b><small>Chỉ bật mí một chút thôi</small></button>
+      </div>
+    </section>
+
+    <section class="section memories-section reveal" id="memories">
+      <p class="eyebrow">NHỮNG KHOẢNH KHẮC ĐÁNG NHỚ</p>
+      <h2>Góc kỷ niệm của anh về em</h2>
+      <p class="section-lead">Một vài khoảnh khắc mà anh lưu giữ.</p>
+      <div class="photo-grid">
+        <figure class="polaroid tilt-left"><img src="assets/images/memory-1.jpg" alt="Kỷ niệm thứ nhất" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="photo-placeholder">♡<small>Thêm ảnh kỷ niệm 01</small></span><figcaption>♡</figcaption></figure>
+        <figure class="polaroid tilt-right"><img src="assets/images/memory-2.jpg" alt="Kỷ niệm thứ hai" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="photo-placeholder">✧<small>Thêm ảnh kỷ niệm 02</small></span><figcaption>♡</figcaption></figure>
+        <figure class="polaroid tilt-left"><img src="assets/images/memory-3.jpg" alt="Kỷ niệm thứ ba" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="photo-placeholder">❀<small>Thêm ảnh kỷ niệm 03</small></span><figcaption>♡</figcaption></figure>
+      </div>
+      <p class="tiny-note">Chạm vào ảnh để xem rõ hơn nhé.</p>
+    </section>
+
+    <section class="section gift-section reveal" id="gift">
+      <p class="eyebrow">MỘT BẤT NGỜ NHO NHỎ</p>
+      <h2>Em mở quà nhé?</h2>
+      <p class="section-lead">Có một món quà đang chờ em khám phá đấy.</p>
+      <button class="gift-box" id="giftBox" aria-label="Mở hộp quà"><span class="gift-bow">✧</span><span class="gift-lid"></span><span class="gift-body"></span><span class="gift-ribbon"></span><span class="gift-glow"></span></button>
+      <p class="gift-hint" id="giftHint">Chạm vào hộp quà để mở nhé ♡</p>
+      <div class="gift-message" id="giftMessage">Một món quà nhỏ ♡<br><small>Mong em có một mùa Giáng sinh thật vui, bình yên và ấm áp và đặt biện là tặng em một tình yêu to bự của anh :33 ♡</small></div>
+    </section>
+
+    <section class="section final-section reveal" id="wish">
+      <p class="eyebrow">ĐIỀU CUỐI CÙNG ANH MUỐN NÓI</p>
+      <div class="final-star">✧</div>
+      <h2>Merry Christmas</h2>
+      <div class="final-letter">
+        <p>Gửi em,</p>
+        <p>Chúc em một mùa Giáng sinh thật an lành. Mong những ngày cuối năm sẽ mang đến cho em nhiều niềm vui, những điều bất ngờ dễ thương và thật nhiều khoảnh khắc đáng nhớ.</p>
+        <p>Cảm ơn em đã dành thời gian khám phá món quà nhỏ này. Anh hy vọng nó đã khiến ngày hôm nay của em đặc biệt hơn một chút.</p>
+        <p>Anh mong rằng, hai đứa mình mãi bên nhau, thấu hiểu nhau và yêu thương nhau nhiều hơn,.. Anh yêu em ♡!</p>
+        <p class="signature">Merry Christmas ♡</p>
+      </div>
+      <button class="button glow-button replay" id="replay">Quay lại từ đầu ↑</button>
+      <p class="footer-note">được làm bằng tất cả sự chăm chút · dành riêng cho em</p>
+    </section>
+  </main>
+
+  <dialog id="letterDialog" class="letter-dialog"><button class="dialog-close" id="dialogClose" aria-label="Đóng">×</button><div class="letter-dialog-content"><span class="dialog-icon">♡</span><p class="eyebrow">MỘT CHÚT TÂM TÌNH</p><h3 id="dialogTitle">Một lời nhắn nhỏ</h3><p id="dialogMessage"></p><span class="dialog-signature">gửi em, với thật nhiều sự dịu dàng ♡</span></div></dialog>
+  <dialog id="photoDialog" class="photo-dialog"><button class="dialog-close" id="photoClose" aria-label="Đóng">×</button><img id="expandedPhoto" alt="Ảnh kỷ niệm phóng to"></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
